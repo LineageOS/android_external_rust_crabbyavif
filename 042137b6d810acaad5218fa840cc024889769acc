@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2da88720_9b25a9c2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11883
+      },
+      "writtenOn": "2026-12-11T08:57:55Z",
+      "side": 1,
+      "message": "https://github.com/webmproject/CrabbyAvif/commit/07221517b55b7fd2b3ca6a26d2b1a745d5c5b0f5\nCan probably pick this already since it\u0027s in the wild",
+      "revId": "042137b6d810acaad5218fa840cc024889769acc",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
